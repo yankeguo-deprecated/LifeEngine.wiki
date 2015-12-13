@@ -3,7 +3,8 @@
 ```javascript
 {
   "contextSet": {
-    "key_a":"b"
+    "key_a":"b",
+    "key_b":null
   }
 }
 ```
