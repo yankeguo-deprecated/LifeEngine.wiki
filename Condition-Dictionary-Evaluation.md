@@ -34,6 +34,16 @@ return true if any sub conditions returns true.
 }
 ```
 
+* `Not`
+
+```javascript
+{
+  "Not":{
+      // Other condition dictionary
+  }
+}
+```
+
 ## Common Operator
 
 * StringEquals:
@@ -49,3 +59,4 @@ return true if any sub conditions returns true.
 * NumberLessThan:
 * NumberLessThanEquals:
 * Boolean:
+* Null:
