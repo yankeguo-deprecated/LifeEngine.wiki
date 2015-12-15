@@ -1,5 +1,3 @@
-* `contextSet`
-
 ```javascript
 {
   "set": {
