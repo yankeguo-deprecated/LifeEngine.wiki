@@ -7,6 +7,7 @@
   },
   "add": {
     "context::key_c":2 // add context::key_c with 2, will force transform to number
+    "context::key_d":"${context::key_e}" // add context::key_d with context::key_e as number
   }
 }
 ```
