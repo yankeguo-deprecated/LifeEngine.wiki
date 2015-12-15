@@ -1,19 +1,19 @@
 ```javascript
 [
   {  // first if clause
-    "if":{
+    "If":{
       // Condition Dictionary, see Condition-Dictionary-Evaluation
     },
-    "do":{
+    "Do":{
       // Action Dictionary, see Action-Dictionary
     },
-    "continue":true // should continue if this clause succeed, default to false
+    "Continue":true // should continue if this clause succeed, default to false
   },
   {  // second if clause
     // ....
   },
   {  // default clause
-    "do":{ }
+    "Do":{ }
   }
 ]
 ```
