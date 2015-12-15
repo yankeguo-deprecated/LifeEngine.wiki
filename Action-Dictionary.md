@@ -2,17 +2,10 @@
 
 ```javascript
 {
-  "contextSet": {
-    "key_a":"b",
-    "key_b":null
+  "set": {
+    "context::key_a":"b",
+    "context::key_b":null,
+    "scene::current":"chapter2_scene2"
   }
-}
-```
-
-* `sceneSwitch`
-
-```javascript
-{
-  "sceneSwitch":"scene_identifier"
 }
 ```
